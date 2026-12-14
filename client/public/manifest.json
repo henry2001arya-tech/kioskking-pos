@@ -1,0 +1,6 @@
+{
+  "name": "KIOSKKING POS",
+  "short_name": "KIOSKKING",
+  "display": "standalone",
+  "start_url": "/"
+}

@@ -1,0 +1,1 @@
+CREATE SEQUENCE IF NOT EXISTS token_number_seq START 1;

@@ -1,0 +1,19 @@
+CREATE TABLE user_permissions (
+    user_id INTEGER PRIMARY KEY
+        REFERENCES users(id)
+        ON DELETE CASCADE,
+
+    dashboard BOOLEAN DEFAULT FALSE,
+    pos BOOLEAN DEFAULT FALSE,
+    kitchen BOOLEAN DEFAULT FALSE,
+    inventory BOOLEAN DEFAULT FALSE,
+    settings BOOLEAN DEFAULT FALSE
+);
+
+INSERT INTO user_permissions
+(user_id,dashboard,pos,kitchen,inventory,settings)
+VALUES
+(1,TRUE,TRUE,TRUE,TRUE,TRUE),
+(2,FALSE,FALSE,FALSE,TRUE,FALSE),
+(3,FALSE,FALSE,TRUE,FALSE,FALSE),
+(4,FALSE,TRUE,FALSE,FALSE,FALSE);
